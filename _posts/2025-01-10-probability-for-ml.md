@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "Probability for Machine Learning"
 date: 2025-01-10
 categories: ml probability

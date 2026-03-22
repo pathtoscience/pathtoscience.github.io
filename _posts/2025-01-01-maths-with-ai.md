@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: post
 title: "Mathematics with AI"
 date: 2025-01-01
 categories: ai math
