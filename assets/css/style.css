@@ -16,7 +16,7 @@
 
     /* Layout & Spacing */
     --width-sidebar: 300px;
-    --width-content: 850px;
+    --width-content: 940px;
     --spacing-unit: 2rem;
     --border-radius: 12px;
     --transition-speed: 0.4s;
@@ -291,7 +291,7 @@ a:hover {
 /* Main Content */
 .content {
     flex: 1;
-    padding: var(--spacing-unit) 5rem;
+    padding: 3rem 4rem;
     max-width: var(--width-content);
 }
 
@@ -305,15 +305,24 @@ a:hover {
 .post-item {
     background: var(--bg-card);
     backdrop-filter: var(--glass-blur);
-    padding: 2.5rem;
+    padding: 2.25rem;
     border-radius: var(--border-radius);
     border: 1px solid var(--border-subtle);
-    margin-bottom: 2.5rem;
+    margin-bottom: 2rem;
     transition: transform 0.6s cubic-bezier(0.34, 1.56, 0.64, 1),
         box-shadow 0.6s cubic-bezier(0.34, 1.56, 0.64, 1),
         border-color 0.4s ease;
     will-change: transform, box-shadow;
     list-style-type: none !important;
+}
+
+.post-item h3 {
+    margin-top: 0;
+    margin-bottom: 0.85rem;
+}
+
+.post-item p:last-child {
+    margin-bottom: 0;
 }
 
 .post-item:hover {
@@ -351,6 +360,174 @@ a:hover {
     transform: scale(1.05) translateY(-3px);
     box-shadow: 0 15px 30px var(--accent-glow);
     color: white;
+}
+
+.btn-secondary {
+    background: var(--bg-card);
+    color: var(--text-headers);
+    border: 1px solid var(--border-subtle);
+    box-shadow: none;
+}
+
+.btn-secondary:hover {
+    background: var(--bg-sidebar);
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+    box-shadow: 0 10px 25px var(--accent-glow);
+}
+
+/* Hero Section */
+.hero-section {
+    margin-bottom: 2.5rem;
+}
+
+.eyebrow {
+    display: inline-block;
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--accent-secondary);
+    margin-bottom: 0.75rem;
+}
+
+.hero-subtitle {
+    font-size: 1.35rem;
+    line-height: 1.5;
+    color: var(--text-headers);
+    font-weight: 500;
+    margin-bottom: 1.25rem;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+/* Grid & Compact Cards */
+.pillar-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.5rem;
+    margin: 1.5rem 0 2.5rem;
+}
+
+.pillar-grid.two-col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.card-compact {
+    padding: 1.75rem;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-compact h3 {
+    margin-top: 0;
+    margin-bottom: 0.75rem;
+    font-size: 1.3rem;
+}
+
+.card-compact p {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    color: var(--text-muted);
+    margin-bottom: 1.25rem;
+    flex: 1;
+}
+
+.card-link {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 600;
+    font-size: 0.92rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+}
+
+/* Course & Project Metadata */
+.meta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.85rem;
+}
+
+.meta-row .post-meta {
+    margin-bottom: 0;
+}
+
+.course-badge {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    background: var(--accent-glow);
+    color: var(--accent-primary);
+    border: 1px solid rgba(88, 166, 255, 0.3);
+}
+
+.tag-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.tag {
+    font-family: 'Outfit', sans-serif;
+    font-size: 0.78rem;
+    font-weight: 500;
+    padding: 0.25rem 0.7rem;
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid var(--border-subtle);
+    color: var(--text-muted);
+}
+
+body.light-mode .tag {
+    background: rgba(9, 105, 218, 0.06);
+}
+
+/* Publications */
+.pub-item h3 {
+    margin-top: 0;
+    margin-bottom: 0.6rem;
+    font-size: 1.3rem;
+    line-height: 1.35;
+}
+
+.pub-authors {
+    font-size: 0.95rem;
+    color: var(--text-main);
+    margin-bottom: 0.35rem;
+}
+
+.pub-venue {
+    font-size: 0.9rem;
+    color: var(--accent-primary);
+    margin-bottom: 0.9rem;
+}
+
+/* Footer */
+.site-footer {
+    margin-top: 4rem;
+    padding-top: 1.75rem;
+    border-top: 1px solid var(--border-subtle);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.site-footer p {
+    margin-bottom: 0;
 }
 
 /* Form Styles - Focused & Premium */
@@ -506,6 +683,11 @@ body.light-mode form textarea:focus {
 
     h1 {
         font-size: 2.5rem;
+    }
+
+    .pillar-grid,
+    .pillar-grid.two-col {
+        grid-template-columns: 1fr;
     }
 }
 

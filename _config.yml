@@ -1,5 +1,5 @@
-title: Path to Science
-description: Research, AI, and Mathematics
+title: "Mamadou Pathé Ly, PhD"
+description: "Path to Science · Research, Teaching & AI"
 url: "https://pathtoscience.github.io"
 baseurl: ""
 theme: null
@@ -10,6 +10,7 @@ permalink: /blog/:title/
 
 social:
   scholar: "https://scholar.google.com/citations?user=rW2NUVcAAAAJ&hl=fr"
+  github: "https://github.com/pathtoscience"
   linkedin: "https://www.linkedin.com/in/mamadou-path%C3%A9-ly-phd-ba3791174/"
   x: "https://x.com/ly1_path"
   personal: "https://sites.google.com/view/pathely/home?authuser=0"
@@ -19,7 +20,9 @@ navigation:
     url: /
   - title: Research
     url: /research/
-  - title: Blog
-    url: /blog/
+  - title: Courses
+    url: /courses/
+  - title: AI Projects
+    url: /projects/
   - title: Contact
     url: /contact/

@@ -1,17 +1,22 @@
 ---
 layout: default
 title: About
+permalink: /about/
 ---
 
-# About Me
+# About Mamadou Pathé Ly, PhD
 
-I am a researcher and developer interested in the intersection of mathematics and artificial intelligence.
+I am an Assistant Professor and researcher working at the intersection of **applied mathematics**, **stochastic analysis**, **optimal control theory**, and **artificial intelligence**.
 
-## Bio
+## Academic Background
 
-I received my PhD in Stochastic Analysis from Gaston Berger University. My work focuses on...
+- **Ph.D. in Stochastic Analysis and Control Theory** — Gaston Berger University (Saint-Louis, Senegal), under the supervision of Prof. Mamadou Abdoul Diop and Prof. Khalil Ezzinbi.
+- **Teaching & Research Affiliations** — Gaston Berger University (UGB), African Institute for Mathematical Sciences (AIMS), West African Institute of Mathematics (IOAM), and National Institute of Statistics (INS).
+- **International Fellowship** — Global Development Fellow, Imperial College London.
 
-## Contact
+## Links
 
-- **Email**: [path@gmail.com](mailto:foulaly2018@example.com)
-- **GitHub**: [pathtoscience](https://github.com/pathtoscience)
+- **Research & Publications**: [Research](/research/) · [Google Scholar]({{ site.social.scholar }})
+- **Teaching**: [Courses &amp; Teaching](/courses/)
+- **Code &amp; AI Systems**: [AI Projects](/projects/) · [GitHub]({{ site.social.github }})
+- **Get in Touch**: [Contact](/contact/)
