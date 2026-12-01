@@ -11,7 +11,8 @@ I am an Assistant Professor and researcher working at the intersection of **appl
 ## Academic Background
 
 - **Ph.D. in Stochastic Analysis and Control Theory** — Gaston Berger University (Saint-Louis, Senegal), under the supervision of Prof. Mamadou Abdoul Diop and Prof. Khalil Ezzinbi.
-- **Teaching & Research Affiliations** — Gaston Berger University (UGB), African Institute for Mathematical Sciences (AIMS), West African Institute of Mathematics (IOAM), and National Institute of Statistics (INS).
+- **Current Teaching** — Institut Ouest Africain de Mathématiques (IOAM).
+- **Prior Teaching &amp; Academic Affiliations** — National Institute of Statistics (INS), African Institute for Mathematical Sciences (AIMS), and Gaston Berger University (UGB).
 - **International Fellowship** — Global Development Fellow, Imperial College London.
 
 ## Links

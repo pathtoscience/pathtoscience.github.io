@@ -39,9 +39,9 @@ My teaching focuses on bridging rigorous mathematical foundations with modern ap
 
 <div class="pillar-grid two-col">
     <div class="post-item card-compact">
-        <span class="post-meta">Academic Focus</span>
-        <h3>Institutions &amp; Workshops</h3>
-        <p>Teaching and scientific training activities connected with <strong>Institut Ouest Africain de Mathématiques (IOAM)</strong>, <strong>Gaston Berger University (UGB)</strong>, <strong>AIMS</strong>, and <strong>INS</strong>.</p>
+        <span class="post-meta">Current Institution</span>
+        <h3>Institut Ouest Africain de Mathématiques (IOAM)</h3>
+        <p>Teaching graduate-level applied mathematics and optimization at <strong>IOAM</strong> (with prior teaching experience at <strong>INS</strong>, <strong>AIMS</strong>, and <strong>UGB</strong>).</p>
     </div>
 
     <div class="post-item card-compact">

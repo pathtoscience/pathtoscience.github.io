@@ -11,7 +11,7 @@ permalink: /
         Research scientist &amp; educator working at the intersection of <strong>stochastic analysis</strong>, <strong>control theory</strong>, <strong>dynamical systems</strong>, and <strong>generative artificial intelligence</strong>.
     </p>
     <p>
-        I hold a Ph.D. in Stochastic Analysis and Control Theory from <strong>Gaston Berger University</strong> (Saint-Louis, Senegal) and teach and collaborate across leading mathematical sciences institutions including <strong>UGB</strong>, <strong>AIMS</strong>, <strong>IOAM</strong>, and <strong>INS</strong>, alongside international fellowships such as the Global Development Fellowship at <strong>Imperial College London</strong>. My goal is to design the next generation of generative models and AI systems—ones that are not only predictive, but <strong>mathematically grounded</strong>, <strong>robust to uncertainty</strong>, and <strong>consistent with physical principles</strong>.
+        I hold a Ph.D. in Stochastic Analysis and Control Theory from <strong>Gaston Berger University</strong> (Saint-Louis, Senegal) and currently teach at the <strong>Institut Ouest Africain de Mathématiques (IOAM)</strong>, alongside research collaborations and prior teaching and fellowship experience including the Global Development Fellowship at <strong>Imperial College London</strong>. My goal is to design the next generation of generative models and AI systems—ones that are not only predictive, but <strong>mathematically grounded</strong>, <strong>robust to uncertainty</strong>, and <strong>consistent with physical principles</strong>.
     </p>
     <div class="hero-actions">
         <a href="{{ '/research/' | relative_url }}" class="btn">Explore Research</a>
