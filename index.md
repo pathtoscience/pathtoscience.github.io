@@ -35,8 +35,8 @@ permalink: /
     <div class="post-item card-compact">
         <span class="post-meta">02 · Academic Instruction</span>
         <h3><a href="{{ '/courses/' | relative_url }}">Courses</a></h3>
-        <p>Graduate and undergraduate teaching in stochastic analysis, optimal control, probability theory, and mathematical foundations of machine learning and AI.</p>
-        <a href="{{ '/courses/' | relative_url }}" class="card-link">Browse Courses &rarr;</a>
+        <p>Currently teaching <strong>Analyse convexe et optimisation</strong> (in French) at the <strong>Institut Ouest Africain de Mathématiques (IOAM)</strong>, plus research mentoring.</p>
+        <a href="{{ '/courses/' | relative_url }}" class="card-link">View Course Details &rarr;</a>
     </div>
 
     <div class="post-item card-compact">
