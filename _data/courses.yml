@@ -21,3 +21,19 @@
     - Dualité & KKT
     - Optimisation Numérique
   materials: []
+- title: Calcul stochastique et applications
+  institution: Institut Ouest Africain de Mathématiques (IOAM)
+  language: En Français
+  status: En cours · démarrage le 14 décembre 2026
+  description: >-
+    Introduction aux outils du calcul stochastique et à leurs applications.
+    Le programme détaillé et les supports de cours seront ajoutés au fil du cours.
+  description_en: >-
+    Introduction to stochastic calculus and its applications. The detailed
+    syllabus and course materials will be added as the course progresses.
+  tags:
+    - 'Langue : Français'
+    - IOAM
+    - Calcul Stochastique
+    - Applications
+  materials: []
