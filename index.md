@@ -6,7 +6,7 @@ permalink: /
 
 <section class="hero-section">
     <span class="eyebrow">Path to Science · Shaping the Future of AI Through Mathematical Rigor</span>
-    <h1>Mamadou Pathé Ly, PhD</h1>
+    <h1>Mamadou Pathé Ly</h1>
     <p class="hero-subtitle">
         Research scientist &amp; educator working at the intersection of <strong>stochastic analysis</strong>, <strong>control theory</strong>, <strong>dynamical systems</strong>, and <strong>generative artificial intelligence</strong>.
     </p>
