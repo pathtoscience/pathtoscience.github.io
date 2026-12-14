@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-# About Mamadou Pathé Ly, PhD
+# About Mamadou Pathé Ly
 
 I am an Assistant Professor and researcher working at the intersection of **applied mathematics**, **stochastic analysis**, **optimal control theory**, and **artificial intelligence**.
 
