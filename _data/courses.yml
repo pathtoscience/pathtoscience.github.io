@@ -1,0 +1,23 @@
+# Add course materials to assets/courses/ and list them under materials.
+- title: Analyse convexe et optimisation
+  institution: Institut Ouest Africain de Mathématiques (IOAM)
+  language: En Français
+  status: Current Course
+  description: >-
+    Cours dispensé en français à l'Institut Ouest Africain de Mathématiques (IOAM).
+    Ce cours aborde les fondements de l'analyse convexe et de l'optimisation :
+    ensembles et fonctions convexes, séparation et conjugaison de Fenchel, calcul
+    sous-différentiel, dualité lagrangienne, conditions d'optimalité
+    (Karush–Kuhn–Tucker) et méthodes numériques d'optimisation.
+  description_en: >-
+    Taught in French. Covers convex sets and functions, separation theorems,
+    Fenchel conjugacy, subdifferential calculus, Lagrangian duality, KKT optimality
+    conditions, and algorithmic optimization methods relevant to applied
+    mathematics and machine learning.
+  tags:
+    - 'Langue : Français'
+    - IOAM
+    - Analyse Convexe
+    - Dualité & KKT
+    - Optimisation Numérique
+  materials: []

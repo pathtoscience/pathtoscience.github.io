@@ -10,28 +10,46 @@ My teaching focuses on bridging rigorous mathematical foundations with modern ap
 
 ---
 
-## Current Course
+## Courses &amp; Materials
 
+{% for course in site.data.courses %}
 <div class="post-item course-card">
     <div class="meta-row">
-        <span class="post-meta">Institut Ouest Africain de Mathématiques (IOAM) · En Français</span>
-        <span class="course-badge">Current Course</span>
+        <span class="post-meta">{{ course.institution }} · {{ course.language }}</span>
+        <span class="course-badge">{{ course.status }}</span>
     </div>
-    <h3>Analyse convexe et optimisation</h3>
-    <p>
-        Cours dispensé en français à l'<strong>Institut Ouest Africain de Mathématiques (IOAM)</strong>. Ce cours aborde les fondements de l'analyse convexe et de l'optimisation : ensembles et fonctions convexes, séparation et conjugaison de Fenchel, calcul sous-différentiel, dualité lagrangienne, conditions d'optimalité (Karush–Kuhn–Tucker) et méthodes numériques d'optimisation.
-    </p>
-    <p>
-        <em>Taught in French.</em> Covers convex sets and functions, separation theorems, Fenchel conjugacy, subdifferential calculus, Lagrangian duality, KKT optimality conditions, and algorithmic optimization methods relevant to applied mathematics and machine learning.
-    </p>
+    <h3>{{ course.title }}</h3>
+    <p>{{ course.description }}</p>
+    {% if course.description_en %}
+    <p><em>{{ course.description_en }}</em></p>
+    {% endif %}
+    {% if course.tags %}
     <div class="tag-list">
-        <span class="tag">Langue : Français</span>
-        <span class="tag">IOAM</span>
-        <span class="tag">Analyse Convexe</span>
-        <span class="tag">Dualité &amp; KKT</span>
-        <span class="tag">Optimisation Numérique</span>
+        {% for tag in course.tags %}
+        <span class="tag">{{ tag }}</span>
+        {% endfor %}
+    </div>
+    {% endif %}
+    <div class="course-materials">
+        <h4>Supports de cours / Course materials</h4>
+        {% if course.materials.size > 0 %}
+        <ul class="material-list">
+            {% for material in course.materials %}
+            <li>
+                <a href="{{ material.file | relative_url }}" download>
+                    <i class="fas fa-download" aria-hidden="true"></i>
+                    <span>{{ material.title }}</span>
+                    {% if material.format %}<span class="material-format">{{ material.format }}</span>{% endif %}
+                </a>
+            </li>
+            {% endfor %}
+        </ul>
+        {% else %}
+        <p class="materials-empty">Les supports de ce cours seront bientôt disponibles.</p>
+        {% endif %}
     </div>
 </div>
+{% endfor %}
 
 ---
 

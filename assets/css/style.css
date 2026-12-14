@@ -497,6 +497,52 @@ body.light-mode .tag {
     background: rgba(9, 105, 218, 0.06);
 }
 
+.course-materials {
+    border-top: 1px solid var(--border-subtle);
+    margin-top: 1rem;
+    padding-top: 1rem;
+}
+
+.course-materials h4 {
+    font-size: 1rem;
+    margin: 0 0 0.75rem;
+}
+
+.material-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.material-list li + li {
+    margin-top: 0.5rem;
+}
+
+.material-list a {
+    align-items: center;
+    display: flex;
+    gap: 0.65rem;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid var(--border-subtle);
+    border-radius: 6px;
+}
+
+.material-list a:hover {
+    background: var(--accent-glow);
+}
+
+.material-format {
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin-left: auto;
+}
+
+.materials-empty {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    margin: 0;
+}
+
 /* Publications */
 .pub-item h3 {
     margin-top: 0;
