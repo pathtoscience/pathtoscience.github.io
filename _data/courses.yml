@@ -36,6 +36,7 @@
     - IOAM
     - Calcul Stochastique
     - Applications
-  materials: - title: Calcul stochastique et applications
-      file: /assets/courses/Calcul Stoch..pdf
+  materials:
+    - title: Supports de calcul stochastique
+      file: /assets/courses/Calcul_Stochastique.pdf
       format: PDF
